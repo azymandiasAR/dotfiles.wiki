@@ -18,3 +18,28 @@ export TERM=kitty
 ```
 gsettings set org.cinnamon.desktop.default-applications.terminal exec [name of your preferred terminal]
 ``` 
+
+***
+
+### Volume controls in Wayland (using `pipewire`)
+Dependencies: `wireplumber`, `pipewire`, `pipewire-pulse`
+Bind this line to your volume keys by checking the XF86keysyms (like XF86AudioRaiseVolume): [list of keysyms](https://wiki.linuxquestions.org/wiki/XF86_keyboard_symbols)
+```
+wpctl set-volume @DEFAULT_AUDIO_SINK@ [num%]+-
+```
+
+### Binding media/volume controls in Hyprland (see above as well)
+Depends on `playerctl` for media controls.
+```
+# Media controls
+bind=, XF86AudioPlay, exec, playerctl play-pause
+bind=, XF86AudioPause, exec, playerctl play-pause
+bind=, XF86AudioNext, exec, playerctl next
+bind=, XF86AudioPrev, exec, playerctl previous
+
+# Volume controls
+binde=,XF86AudioMute, exec, wpctl set-volume @DEFAULT_AUDIO_SINK@ 0%
+binde=, XF86AudioRaiseVolume, exec, wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+
+binde=, XF86AudioLowerVolume, exec, wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-
+
+```
