@@ -28,6 +28,8 @@ Bind this line to your volume keys by checking the XF86keysyms (like XF86AudioRa
 wpctl set-volume @DEFAULT_AUDIO_SINK@ [num%]+-
 ```
 
+***
+
 ### Binding media/volume controls in Hyprland (see above as well)
 Depends on `playerctl` for media controls.
 ```
