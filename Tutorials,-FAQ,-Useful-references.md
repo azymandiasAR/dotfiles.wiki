@@ -1,5 +1,5 @@
 ### Resources
-- [Catppuccin themes](https://github.com/catppuccin)
+- [Nord colourschemes](https://www.nordtheme.com/)
 - [Dotfile management, pending](https://dev.to/jerrynsh/a-brief-guide-to-manage-dotfiles-1h59)
 - [Alternative X packages for Wayland](https://github.com/swaywm/sway/wiki/i3-Migration-Guide)
 
