@@ -1,6 +1,6 @@
 ### Resources
 - [Nord colourschemes](https://www.nordtheme.com/)
-- [Dotfile management, pending](https://dev.to/jerrynsh/a-brief-guide-to-manage-dotfiles-1h59)
+- [Dotfile management, pending](https://www.anishathalye.com/2014/08/03/managing-your-dotfiles/)
 - [Alternative X packages for Wayland](https://github.com/swaywm/sway/wiki/i3-Migration-Guide)
 
 ### Setting environment variables
