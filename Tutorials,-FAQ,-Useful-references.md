@@ -2,6 +2,9 @@
 1) Choose a distro and install it. [I use Arch, by the way.]
 2) Choose a shell, find a good theme and auto-completion plugins for it. [For me: `zsh`, [Oh My Zsh](https://github.com/ohmyzsh/ohmyzsh), and [powerlevel10k](https://github.com/romkatv/powerlevel10k)
 3) Choose a colourscheme and match all of the following apps to it. Or alternatively, use [pywal](https://github.com/dylanaraps/pywal) [[Nord](https://nordtheme.com) for me]
+(You can find some of the apps you need [here](https://github.com/swaywm/sway/wiki/Useful-add-ons-for-sway))
+4) Choose a terminal (EX: `kitty`) and customize it with your colourscheme (EX: nord)
+5) Do the same with application launchers, bars, 
 
 ### Resources
 - [Nord colourschemes](https://www.nordtheme.com/)
