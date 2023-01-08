@@ -4,12 +4,15 @@
 3) Choose a colourscheme and match all of the following apps to it. Or alternatively, use [pywal](https://github.com/dylanaraps/pywal) [[Nord](https://nordtheme.com) for me]
 (You can find some of the apps you need [here](https://github.com/swaywm/sway/wiki/Useful-add-ons-for-sway))
 4) Choose a terminal (EX: `kitty`) and customize it with your colourscheme (EX: nord)
-5) Do the same with application launchers, bars, 
+5) Do the same with application launchers, bars, etc.
+6) Set fonts. 
 
 ### Resources
 - [Nord colourschemes](https://www.nordtheme.com/)
 - [Dotfile management, pending](https://www.anishathalye.com/2014/08/03/managing-your-dotfiles/)
 - [Alternative X packages for Wayland](https://github.com/swaywm/sway/wiki/i3-Migration-Guide)
+- [Font configuration: ArchWiki](https://wiki.archlinux.org/title/Font_configuration)
+- [Font-config usage](https://www.reddit.com/r/swaywm/comments/ok2u68/change_default_font/)
 
 ### Setting environment variables
 Use a file which is sourced by your shell (currently `bash` for me).
